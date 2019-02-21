@@ -1,1 +1,0 @@
-![](https://github.com/Mineria-de-datos-aplicada-a-delitos-sexuales/blob/master/wiki/Entrega3_DelitosSexuales.pdf)
