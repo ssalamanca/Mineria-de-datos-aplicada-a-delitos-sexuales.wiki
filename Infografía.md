@@ -1,1 +1,1 @@
-![](https://github.com/ssalamanca/Mineria-de-datos-aplicada-a-delitos-sexuales/tree/master/wiki/Delitos_sexuales_en_colombia.pdf)
+![](https://github.com/ssalamanca/Mineria-de-datos-aplicada-a-delitos-sexuales/tree/master/wiki/Infografia-Delitos_sexuales_en_colombia.png)
