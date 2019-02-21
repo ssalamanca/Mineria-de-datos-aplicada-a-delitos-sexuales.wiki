@@ -7,5 +7,5 @@ Trabajo hecho por:
 * Nicolas Mendez
 * Santiago Salamanca
 * William Forero
-[Ver infografía acerca de los Delitos Sexuales en Colombia](https://github.com/ssalamanca/Mineria-de-datos-aplicada-a-delitos-sexuales/wiki/Infograf%C3%ADa)
+**[Ver infografía acerca de los Delitos Sexuales en Colombia](https://github.com/ssalamanca/Mineria-de-datos-aplicada-a-delitos-sexuales/wiki/Infograf%C3%ADa)
 
