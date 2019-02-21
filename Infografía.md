@@ -1,0 +1,1 @@
+![](https://github.com/ssalamanca/Mineria-de-datos-aplicada-a-delitos-sexuales/tree/master/wiki/Delitos sexuales en colombia.pdf)
